@@ -1,6 +1,6 @@
 # Operation Log Recon
 
-[Explore the interactive report](https://samuelrw.github.io/operation-log-recon/) · [My portfolio](https://samuelrw.github.io/)
+[Explore the interactive report](https://samuelhatangimana.github.io/operation-log-recon/) · [My portfolio](https://samuelhatangimana.github.io/)
 
 I started this project during my Python Fundamentals training. My first script printed the same authentication log several times under different headings. I wanted to answer a simpler question. If I’m looking for failed login attempts, which lines should I actually read?
 
